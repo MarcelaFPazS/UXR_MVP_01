@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-primary-default: #1A0DAB;
+  --color-primary-hover: #150B87;
+  --color-primary-pressed: #0F0862;
+  --color-primary-disabled: #B3B3CC;
+  --color-primary-subtle: #E8E8F5;
+
+  --color-status-error: #D32F2F;
+  --color-status-error-bg: #FDECEA;
+  --color-status-success: #2E7D32;
+  --color-status-success-bg: #EDF7ED;
+  --color-status-warning: #E65100;
+  --color-status-warning-bg: #FFF3E0;
+  --color-status-info: #0277BD;
+  --color-status-info-bg: #E3F2FD;
+
+  --color-neutral-0: #FFFFFF;
+  --color-neutral-50: #F5F5F5;
+  --color-neutral-100: #E0E0E0;
+  --color-neutral-300: #9E9E9E;
+  --color-neutral-500: #616161;
+  --color-neutral-700: #212121;
+  --color-neutral-900: #111111;
+
+  --color-pill-gray: #757575;
+  --color-pill-dark: #212121;
+  --color-pill-orange: #E65100;
+  --color-pill-green: #2E7D32;
+  --color-pill-blue: #1A0DAB;
+  --color-pill-red: #D32F2F;
+}
+
+/* Custom scrollbars for a clean workspace feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.5);
+}

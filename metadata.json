@@ -1,0 +1,6 @@
+{
+  "name": "Planificador UXR",
+  "description": "MVP Funcional para la planificación estratégica y recomendación de artefactos de UX Research en células ágiles de producto.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
